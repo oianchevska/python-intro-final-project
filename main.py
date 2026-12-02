@@ -41,11 +41,11 @@ def display_results(results):
     print("-" * 40)
 
     for r in results:
-        #print(r["author_name"])
         print(f"  Author:     {', '.join(r.get('author_name') or ['Unknown'])}")
         print(f"  Title:     {r.get('title', 'Unknown')}")
         print(f"  First Published: {r.get('first_publish_year', "N/A")}")
-        print(f"  Edition Count: {r.get('edition_count', "N/A"):,}")
+        print(f"  Edition Count: {r.get('edition_count', "N/A")}")
+        print(f"  Ebook Access: {r.get('ebook_access', "N/A")}")
         print("-" * 40)
 
 
@@ -77,11 +77,6 @@ def main():
 
     print(f"Found {len(results)} books.")
 
-
-    #print(f"Fetched {len(records)} records.")
-    #print(records[0])  # inspect the first record
-    #print(records)
-    #display_results(records)
 
 
 if __name__ == "__main__":
