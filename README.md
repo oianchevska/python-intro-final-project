@@ -62,3 +62,5 @@ Describe each interaction your CLI supports. For example:
 
 - **Filter by author** — provide a full or partial author name using the --author argument to display all matching books from the retrieved dataset
 
+- **Filter by book** — provide a full or partial book name using the --book argument to display all matching books from the retrieved dataset
+
