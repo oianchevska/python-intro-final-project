@@ -1,16 +1,18 @@
-# [Project Title]
+# [Open Library Book Explorer]
 
-A brief one- or two-sentence description of what this program does.
+A Python command-line application that retrieves and processes book data from the Open Library API. 
+It allows users to search for books by author and displays information
+such as the book title, author, first publication year, number of editions, and ebook availability.
 
 ## API
 
-This project uses the [API Name](https://api-url-here.com) API.
+This project uses the [API_URL](https://openlibrary.org/search.json) API.
 
 ## Installation
 
 1. Clone this repository:
    ```bash
-   git clone https://github.com/your-username/python-intro-final-project.git
+   git clone https://github.com/oianchevska/python-intro-final-project
    cd python-intro-final-project
    ```
 
@@ -31,12 +33,34 @@ This project uses the [API Name](https://api-url-here.com) API.
 ```bash
 python main.py
 ```
+Run the program by providing an author's name as a command-line argument:
 
-Describe what happens when the program runs — what prompt(s) appear and what the user can do.
+python main.py --author Hemingway
+
+The program retrieves book data from the Open Library API, processes the data, and filters the results based on the author's name provided by the user.
+
+The search is case-insensitive and supports partial name matches within the retrieved dataset.
+
+The results are displayed in the terminal and include:
+
+Author name
+Book title
+First publication year
+Number of editions
+Ebook availability
+
+Search Examples
+
+python main.py --author Hemingway
+python main.py --author Tolkien
+python main.py --author "Stephen King"
+
 
 ## CLI Interactions
 
 Describe each interaction your CLI supports. For example:
 
-- **Filter by region** — enter a region name to see all matching records
-- **Look up by name** — enter a name to see details for one specific record
+- **Filter by author** — provide a full or partial author name using the --author argument to display all matching books from the retrieved dataset
+
+- **Filter by book** — provide a full or partial book name using the --book argument to display all matching books from the retrieved dataset
+
