@@ -67,16 +67,12 @@ Describe each interaction your CLI supports. For example:
 ## Option A - Visualization
 I chose the Visualization extension track to explore and present book data using Matplotlib. This extension helps users better understand the retrieved data through a visual representation.
 
-The project uses Matplotlib to create a bar chart that displays the number of books for each author in the retrieved dataset.
-
-Main Takeaway: The chart helps users compare the number of book records across different authors and identify which authors have more or fewer books in the retrieved dataset.
+The project uses Matplotlib to create a bar chart that displays the top 10 books for choosen author, ranked by the number of editions in the retrieved dataset.
 
 Why I Chose a Bar Chart: I chose a bar chart because it is a simple and effective way to compare numerical values across different categories. It makes the differences between authors easy to understand without reviewing individual book records.
 
 ## Video Demo
 
-## Video Demo
-
 The video demonstrates how the application works, including API data retrieval, data processing, CLI interactions, error handling, and data visualization.
 
-[Watch the Project Demo](YOUR_VIDEO_LINK)
+[https://youtu.be/yCSImvdSLpg](YOUR_VIDEO_LINK)
