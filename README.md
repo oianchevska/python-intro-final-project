@@ -68,7 +68,7 @@ Describe each interaction your CLI supports. For example:
 I chose the Visualization extension track to explore and present book data using Matplotlib. This extension helps users better understand the retrieved data through a visual representation.
 
 The project uses Matplotlib to create a bar chart that displays the top 10 books for choosen author, ranked by the number of editions in the retrieved dataset.
-
+Main Takeaway: The chart reveals which books by the selected author have been published in the largest number of editions. It also highlights the differences in edition counts between the author's most frequently published books, providing insight into their publishing history.
 Why I Chose a Bar Chart: I chose a bar chart because it is a simple and effective way to compare numerical values across different categories. It makes the differences between authors easy to understand without reviewing individual book records.
 
 ## Video Demo
